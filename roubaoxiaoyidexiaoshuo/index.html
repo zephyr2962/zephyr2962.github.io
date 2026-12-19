@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肉包小姨的小说_肉包小姨小说全集_都市情感作者专栏</title>
+<meta name="description" content="肉包小姨的小说官方专栏，收录都市情感、女性成长与职场题材代表作，提供新书动态、连载更新、读者书评与阅读指南。">
+<meta name="keywords" content="肉包小姨的小说,肉包小姨,都市情感小说,女性成长小说,网络文学">
+<meta name="author" content="肉包小姨工作室">
+<meta property="og:title" content="肉包小姨的小说_肉包小姨小说全集_都市情感作者专栏">
+<meta property="og:description" content="肉包小姨的小说官方专栏，收录都市情感、女性成长与职场题材代表作。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://roubaoxiaoyi.example.com/">
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-soft:#48506a;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --brand:#5a4bd6;
+  --brand-deep:#3f32a8;
+  --accent:#e8626f;
+  --accent-soft:#fde8ea;
+  --line:#e2e5ef;
+  --mint:#2fa48a;
+  --shadow:0 10px 30px rgba(29,36,51,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.35}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:84px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem}
+.nav-links a{
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:2.5rem;height:2.5rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(90,75,214,.18),transparent 60%),
+    radial-gradient(700px 360px at 8% 110%,rgba(232,98,111,.16),transparent 60%),
+    var(--paper);
+  padding:3.6rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:-.5px}
+.hero h1 span{color:var(--brand)}
+.hero .kicker{
+  display:inline-block;background:var(--accent-soft);color:#b1323f;
+  font-size:.8rem;font-weight:700;letter-spacing:1px;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:1rem 0 0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(90,75,214,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(90,75,214,.45);outline-offset:2px}
+.hero-figure{
+  background:var(--card);border-radius:24px;padding:1rem;box-shadow:var(--shadow);
+  transform:rotate(1.2deg);
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);text-align:center;padding:.6rem .2rem .1rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* generic section */
+.section{padding:3.4rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-top:.3rem}
+.section-head p{color:var(--ink-soft);margin:.8rem 0 0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.tag{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem 1rem;
+}
+.search-box input{
+  border:none;background:transparent;font-family:inherit;font-size:.9rem;color:var(--ink);
+  padding:.3rem 0;width:11rem;outline:none;
+}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(90,75,214,.12)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-hint{font-size:.84rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em}
+
+/* books grid */
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.book:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfd2ec}
+.book-cover{aspect-ratio:16/10;object-fit:cover;width:100%}
+.book-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.book-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-soft);margin-bottom:.5rem}
+.pill{background:#eef0fb;color:var(--brand-deep);border-radius:999px;padding:.12rem .6rem;font-weight:700}
+.book h3{font-size:1.06rem}
+.book p{font-size:.9rem;color:var(--ink-soft);margin:.55rem 0 0;flex:1}
+.book-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;gap:.5rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f2f3f9;border:1px solid transparent;
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{background:#e8e9f6;color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.liked{background:var(--accent-soft);color:#b1323f;border-color:#f6c6cb}
+.icon-btn.saved{background:#e5f6f0;color:#1e7a64;border-color:#bfe7da}
+
+/* intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.split h3{font-size:1.2rem;margin-top:1.4rem}
+.split h3:first-child{margin-top:0}
+.split p{color:var(--ink-soft);margin:.6rem 0 0;font-size:.96rem}
+.quote{
+  margin-top:1.6rem;border-left:4px solid var(--brand);background:var(--card);
+  border-radius:0 14px 14px 0;padding:1rem 1.2rem;font-size:.95rem;color:var(--ink);
+}
+
+/* timeline / news */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#cfd2ec;box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.news-item h3{font-size:1.04rem;margin:.4rem 0 .5rem}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#c8cbf0}
+.faq summary{
+  cursor:pointer;padding:1rem 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:6px}
+.faq .answer{padding:0 0 1.1rem;color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* comment / community */
+.community{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.panel h3{font-size:1.08rem}
+.panel .sub{font-size:.86rem;color:var(--ink-soft);margin:.35rem 0 0}
+.form-row{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.form-row input,.form-row textarea{
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#f8f9fd;
+  border:1px solid var(--line);border-radius:12px;padding:.65rem .9rem;flex:1;min-width:0;
+}
+.form-row textarea{min-height:88px;resize:vertical}
+.form-row input:focus-visible,.form-row textarea:focus-visible{outline:2px solid var(--brand);outline-offset:1px;background:#fff}
+.comment-list{margin-top:1.3rem;display:grid;gap:.9rem}
+.comment{
+  background:#f8f9fd;border-radius:12px;padding:.9rem 1.1rem;font-size:.9rem;color:var(--ink-soft);
+  border:1px solid #eceefa;
+}
+.comment b{color:var(--ink);display:block;font-size:.9rem;margin-bottom:.2rem}
+.comment .c-actions{display:flex;gap:.8rem;margin-top:.5rem;font-size:.8rem}
+.comment .c-actions button{
+  background:none;border:none;color:var(--brand);font-weight:700;cursor:pointer;padding:0;font-family:inherit;
+}
+.comment .c-actions button:hover{text-decoration:underline}
+.comment .c-actions button:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+.side-card{margin-top:1.2rem}
+.side-card ul{display:grid;gap:.6rem;margin-top:.8rem}
+.side-card li{font-size:.9rem;color:var(--ink-soft);display:flex;gap:.5rem}
+.side-card li b{color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:#1d2433;color:#c7cbdb;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:.8rem}
+.site-footer a{color:#a9b0c6;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer p{font-size:.88rem;color:#9aa1b8;margin:.5rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8a91a8;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(90,75,214,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid rgba(90,75,214,.5);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2433;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .books{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split,.community{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 5vw;
+  }
+  .nav-links.open{max-height:340px;padding:.6rem 5vw 1rem}
+  .nav-links a{width:100%;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .nav-links a:last-child{border-bottom:none}
+  .books,.news{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  body{font-size:.97rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"肉包小姨的小说",
+  "url":"https://roubaoxiaoyi.example.com/",
+  "description":"肉包小姨的小说官方专栏，收录都市情感、女性成长与职场题材代表作，提供新书动态、连载更新与读者书评。",
+  "inLanguage":"zh-CN",
+  "author":{
+    "@type":"Person",
+    "name":"肉包小姨",
+    "jobTitle":"都市情感小说作者",
+    "description":"肉包小姨长期创作都市情感与女性成长题材小说，以细腻笔触书写普通人的选择与坚持。"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"肉包小姨工作室"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://roubaoxiaoyi.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="肉包小姨的小说 首页">
+      <span class="logo-mark" aria-hidden="true">肉</span>
+      <span>肉包小姨的小说</span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works">作品书架</a></li>
+        <li><a href="#about">作者手记</a></li>
+        <li><a href="#news">新书动态</a></li>
+        <li><a href="#community">读者书评</a></li>
+        <li><a href="#faq">阅读指南</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">都市情感 · 女性成长 · 现实题材</span>
+        <h1>肉包小姨的小说，写给每个在城市里认真生活的<span>普通人</span></h1>
+        <p>肉包小姨的小说以都市情感与女性成长为主线，从出租屋里的深夜加班，到菜市场清晨的第一盏灯，再到家庭关系里那些说不出口的牵挂，她用温和而克制的笔触，把寻常日子写出不动声色的力量。</p>
+        <p>这里汇集了肉包小姨的小说代表作、连载更新与读者书评，也有作者对于创作、阅读和生活的手记，方便你按题材与更新状态快速找到想读的那一本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览全部作品</a>
+          <a class="btn btn-ghost" href="#about">读读作者手记</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>12 部</b><span>已完结与连载作品</span></div>
+          <div class="stat"><b>8 年</b><span>持续创作时间</span></div>
+          <div class="stat"><b>每周 3 更</b><span>固定连载更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=70" alt="书桌上摊开的肉包小姨的小说书稿与一杯热茶" width="900" height="600" loading="lazy">
+        <figcaption>深夜书桌，是肉包小姨的小说最常见的诞生地</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Works</span>
+        <h2>作品书架：按题材筛选肉包小姨的小说</h2>
+        <p>每本书都标注了题材、更新状态与一句话简介。点选标签可以快速筛选，也可以在右上角搜索框输入书名或关键词，页面会即时给出反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag active" data-filter="all">全部作品</button>
+        <button class="tag" data-filter="都市">都市情感</button>
+        <button class="tag" data-filter="成长">女性成长</button>
+        <button class="tag" data-filter="职场">职场人生</button>
+        <button class="tag" data-filter="家庭">家庭关系</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索书名或关键词" aria-label="搜索作品">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">共展示 6 部作品。</p>
+
+      <div class="books" id="bookList">
+
+        <article class="book" data-cat="都市" data-keywords="出租屋 地铁 加班 都市情感">
+          <img class="book-cover" src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="肉包小姨的小说《合租的第七个春天》封面预览，暖光下的旧公寓窗台" width="800" height="500" loading="lazy">
+          <div class="book-body">
+            <div class="book-meta"><span class="pill">都市情感</span><span>已完结</span></div>
+            <h3>合租的第七个春天</h3>
+            <p>三室一厅的旧公寓里，四个年轻人在通勤、催债和相亲之间彼此照应。肉包小姨的小说最擅长把合租生活写成一场温柔的共同体实验。</p>
+            <div class="book-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>1284</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="成长" data-keywords="三十岁 辞职 重启 女性成长">
+          <img class="book-cover" src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="肉包小姨的小说《三十岁那年我重新出发》封面预览，城市天际线剪影" width="800" height="500" loading="lazy">
+          <div class="book-body">
+            <div class="book-meta"><span class="pill">女性成长</span><span>已完结</span></div>
+            <h3>三十岁那年我重新出发</h3>
+            <p>辞职、搬家、学一门新技能，主角没有逆袭剧本，只有一次次把生活重新摆正的耐心。肉包小姨的小说里，成长从来不是口号，而是具体的选择。</p>
+            <div class="book-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>963</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="职场" data-keywords="职场 提案 会议室 都市">
+          <img class="book-cover" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=70" alt="肉包小姨的小说《会议室里没有答案》封面预览，办公室会议场景" width="800" height="500" loading="lazy">
+          <div class="book-body">
+            <div class="book-meta"><span class="pill">职场人生</span><span>连载中</span></div>
+            <h3>会议室里没有答案</h3>
+            <p>一场持续三个月的项目拉锯战，把职场里的小心翼翼、相互托付与体面退场写得清清楚楚。肉包小姨的小说对职场细节的观察常被读者称为“太真实”。</p>
+            <div class="book-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>1517</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="家庭" data-keywords="母亲 厨房 家常 家庭关系">
+          <img class="book-cover" src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=70" alt="肉包小姨的小说《母亲的厨房》封面预览，家庭厨房暖色调场景" width="800" height="500" loading="lazy">
+          <div class="book-body">
+            <div class="book-meta"><span class="pill">家庭关系</span><span>已完结</span></div>
+            <h3>母亲的厨房</h3>
+            <p>从一顿没吃完的年夜饭写起，母女之间隔着二十年的沉默被一锅汤慢慢熬开。肉包小姨的小说写亲情，从不回避争执，也不吝惜和解。</p>
+            <div class="book-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>1102</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="都市" data-keywords="夜班 便利店 陌生人 都市情感">
+          <img class="book-cover" src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=70" alt="肉包小姨的小说《便利店的灯一直亮着》封面预览，夜晚便利店灯箱" width="800" height="500" loading="lazy">
+          <div class="book-body">
+            <div class="book-meta"><span class="pill">都市情感</span><span>连载中</span></div>
+            <h3>便利店的灯一直亮着</h3>
+            <p>以一家二十四小时便利店为坐标，记录凌晨三点来买咖啡的夜班护士、考研生与外卖骑手。肉包小姨的小说让陌生人之间的善意有了形状。</p>
+            <div class="book-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>842</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="成长" data-keywords="写作 书店 小镇 女性成长">
+          <img class="book-cover" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="肉包小姨的小说《小镇书店的雨季》封面预览，书架与雨窗" width="800" height="500" loading="lazy">
+          <div class="book-body">
+            <div class="book-meta"><span class="pill">女性成长</span><span>已完结</span></div>
+            <h3>小镇书店的雨季</h3>
+            <p>回乡接手一家快倒闭的旧书店，主角在整理旧书的过程中重新认识了父亲，也重新认识了自己。肉包小姨的小说在安静处有力量。</p>
+            <div class="book-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>735</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>作者手记：肉包小姨的小说从哪里来</h2>
+        <p>很多读者问，肉包小姨的小说为什么总有一种“身边人”的质感。答案其实很朴素：故事大多来自真实的生活切片，再经过长时间的重组与打磨。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="肉包小姨在书桌前手写小说大纲，旁边放着便签与马克笔" width="900" height="620" loading="lazy">
+        <div>
+          <h3>从生活里取样，而不是从模板里拼装</h3>
+          <p>肉包小姨的小说最初写在一部旧手机的备忘录里。那时候她刚结束一份通勤两小时的工作，每天在地铁上记录一句话：谁在今天帮了你，谁又对你说了句难听的话。这些碎片后来成了《合租的第七个春天》的底稿。</p>
+          <h3>把普通人的选择写得可信</h3>
+          <p>在肉包小姨的小说里，人物很少做出惊天动地的决定。她们可能只是拒绝了第二次的相亲，或者把简历重新改了一遍，又或者在深夜给很久没联系的朋友发了一条“在吗”。正是这些小动作，构成了生活的转折。</p>
+          <h3>语言克制，情绪留白</h3>
+          <p>她习惯把激烈的部分藏在细节里：一杯凉掉的豆浆、一双没来得及洗的鞋、一句没说完的解释。肉包小姨的小说很少直接抒情，读者往往是在合上书之后，才慢慢被某个场景击中。</p>
+          <div class="quote">“我不太会写传奇，我只想把那些认真过日子的人，好好地写下来。”——肉包小姨</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>新书动态与连载资讯</h2>
+        <p>这里汇总肉包小姨的小说最新创作进度、上线安排与线下活动信息，方便老读者与新朋友同步掌握。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>《会议室里没有答案》进入收官卷</h3>
+          <p>肉包小姨的小说连载新作已更新至第四十二章，主线进入项目验收阶段。作者表示，收官卷会把前面埋下的几处人物关系逐一解开，同时保留一点不确定的余地。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>《便利店的灯一直亮着》新增支线人物</h3>
+          <p>本周更新加入了一位新登场的夜班护士角色。肉包小姨的小说在这一章里用了大量对话推进情节，读者反馈“像在看一部没有背景音乐的短片”。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>年末读者见面会预告</h3>
+          <p>肉包小姨将在月底参加一场线上分享会，主题围绕都市情感小说中的细节真实感。届时会分享几份未公开的手稿页，并回答读者关于人物原型的提问。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>经典作品重排新版上市</h3>
+          <p>《母亲的厨房》与《三十岁那年我重新出发》推出修订版，校正了早期连载中的部分细节。肉包小姨的小说新旧版本对照表已同步更新至阅读指南。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>读者书评：他们把肉包小姨的小说读成了自己的故事</h2>
+        <p>以下评论来自长期追更的读者，欢迎在下方写下你的阅读感受，也可以点击“点赞”为喜欢的评论投上一票。</p>
+      </div>
+      <div class="community">
+        <div class="panel">
+          <h3>写下你的书评</h3>
+          <p class="sub">评论会即时显示在下方列表中，仅保存在当前页面，用于演示前端交互。</p>
+          <div class="form-row">
+            <input type="text" id="commentName" placeholder="你的昵称" aria-label="昵称" maxlength="16">
+          </div>
+          <div class="form-row">
+            <textarea id="commentText" placeholder="说说你最喜欢的肉包小姨的小说片段……" aria-label="评论内容" maxlength="200"></textarea>
+          </div>
+          <div class="form-row">
+            <button class="btn btn-primary" id="commentSubmit" type="button">发表书评</button>
+          </div>
+
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <b>晚班地铁的乘客</b>
+              《合租的第七个春天》里那段关于分账单的争吵，读着读着就笑了，肉包小姨的小说真是太懂合租了。
+              <div class="c-actions"><button class="c-like" type="button">♡ 赞 <span>56</span></button><button type="button" class="c-reply-trigger" data-name="晚班地铁的乘客">查看上下文</button></div>
+            </div>
+            <div class="comment">
+              <b>周末书店老板</b>
+              《小镇书店的雨季》是我今年读过最安静的一本，肉包小姨的小说总能把日常写出回声。
+              <div class="c-actions"><button class="c-like" type="button">♡ 赞 <span>41</span></button><button type="button" class="c-reply-trigger" data-name="周末书店老板">查看上下文</button></div>
+            </div>
+            <div class="comment">
+              <b>三十岁在读在读</b>
+              辞职那段看得手心出汗，肉包小姨的小说没有给主角开挂，这一点我很感激。
+              <div class="c-actions"><button class="c-like" type="button">♡ 赞 <span>78</span></button><button type="button" class="c-reply-trigger" data-name="三十岁在读在读">查看上下文</button></div>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="panel side-card">
+            <h3>阅读小贴士</h3>
+            <ul>
+              <li><b>通勤</b>单章阅读约 6 分钟，适合地铁途中读完一段。</li>
+              <li><b>夜读</b>建议从《便利店的灯一直亮着》开始，节奏舒缓。</li>
+              <li><b>入门</b>第一次读肉包小姨的小说，可先看《合租的第七个春天》。</li>
+              <li><b>深读</b>家庭题材读者优先推荐《母亲的厨房》。</li>
+            </ul>
+          </div>
+          <div class="panel side-card">
+            <h3>分享与收藏</h3>
+            <p class="sub">把这份肉包小姨的小说书架分享给同样爱读故事的朋友。</p>
+            <div class="form-row">
+              <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+              <button class="btn btn-primary" id="shareBtn" type="button">分享提示</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>阅读指南：常见问题解答</h2>
+        <p>关于肉包小姨的小说的阅读顺序、更新节奏与题材选择，这里集中回答读者最常问的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>第一次读肉包小姨的小说，应该从哪一本开始？</summary>
+          <p class="answer">如果偏爱轻快的都市群像，推荐从《合租的第七个春天》入门，人物关系清晰、节奏平缓；如果更关注个人成长线，可以从《三十岁那年我重新出发》读起，它的章节结构更适合分次阅读。</p>
+        </details>
+        <details>
+          <summary>肉包小姨的小说是按什么顺序更新的？</summary>
+          <p class="answer">连载作品通常每周更新三次，固定在周二、周四与周六晚间；遇到节日或修订期会提前公告调整。已完结作品不再新增章节，但会不定期补充番外篇。</p>
+        </details>
+        <details>
+          <summary>这些作品的题材有什么共同点？</summary>
+          <p class="answer">肉包小姨的小说普遍聚焦城市普通人的日常生活，强调人物在选择面前的犹豫与坚持，情绪表达以细节为主，避免过度戏剧化的冲突。</p>
+        </details>
+        <details>
+          <summary>我可以把肉包小姨的小说推荐给哪些朋友？</summary>
+          <p class="answer">适合推荐给正在经历职业转折、刚刚独立生活，或者喜欢在文字里寻找平静的读者。每本书的简介中都有题材标注，方便对方按兴趣挑选。</p>
+        </details>
+        <details>
+          <summary>页面上是否提供完整章节阅读？</summary>
+          <p class="answer">本页面主要展示作品概览、动态与读者书评，完整的章节阅读请通过正式发布渠道获取。页面上的收藏与点赞功能用于记录你的阅读偏好。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>肉包小姨的小说</h4>
+      <p>专注都市情感与女性成长题材的个人创作专栏，记录普通人在城市生活中的选择、和解与坚持。</p>
+    </div>
+    <div>
+      <h4>作品导航</h4>
+      <ul>
+        <li><a href="#works">全部作品书架</a></li>
+        <li><a href="#works">都市情感作品</a></li>
+        <li><a href="#works">女性成长作品</a></li>
+        <li><a href="#news">连载更新动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于本站</h4>
+      <ul>
+        <li><a href="#about">作者手记</a></li>
+        <li><a href="#community">读者书评</a></li>
+        <li><a href="#faq">阅读指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与合作</h4>
+      <ul>
+        <li><a href="#community">读者来信</a></li>
+        <li><a href="#news">活动预告</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 肉包小姨的小说 · 版权所有</span>
+    <span>内容为虚构创作展示，阅读请支持正版渠道</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var tags = document.querySelectorAll('.tag');
+  var books = document.querySelectorAll('.book');
+  var hint = document.getElementById('filterHint');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    books.forEach(function(b){
+      var cat = b.getAttribute('data-cat');
+      var text = (b.textContent + ' ' + (b.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = kw === '' || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      b.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    hint.textContent = '共展示 ' + count + ' 部作品' + (kw ? '，搜索关键词：' + searchInput.value.trim() : '') + '。';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentFilter = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '感谢喜欢这本肉包小姨的小说' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的书架收藏' : '已移出收藏');
+    });
+  });
+
+  /* 书评点赞 */
+  document.querySelectorAll('.c-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var on = btn.dataset.on === '1';
+      btn.dataset.on = on ? '0' : '1';
+      span.textContent = on ? n - 1 : n + 1;
+      btn.style.color = on ? '' : '#b1323f';
+      showToast(on ? '已取消点赞' : '已为这条书评点赞');
+    });
+  });
+
+  /* 查看上下文 */
+  document.querySelectorAll('.c-reply-trigger').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('来自「' + btn.getAttribute('data-name') + '」的完整书评，可在作品详情页继续阅读');
+    });
+  });
+
+  /* 发表书评 */
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentList = document.getElementById('commentList');
+  commentSubmit.addEventListener('click', function(){
+    var name = document.getElementById('commentName').value.trim();
+    var text = document.getElementById('commentText').value.trim();
+    if(!name || !text){
+      showToast('请填写昵称和书评内容');
+      return;
+    }
+    var div = document.createElement('div');
+    div.className = 'comment';
+    div.innerHTML = '<b></b><span class="ct"></span>' +
+      '<div class="c-actions"><button class="c-like" type="button">♡ 赞 <span>0</span></button></div>';
+    div.querySelector('b').textContent = name;
+    div.querySelector('.ct').textContent = text;
+    commentList.insertBefore(div, commentList.firstChild);
+    var likeBtn = div.querySelector('.c-like');
+    likeBtn.addEventListener('click', function(){
+      var s = likeBtn.querySelector('span');
+      var v = parseInt(s.textContent, 10);
+      var on = likeBtn.dataset.on === '1';
+      likeBtn.dataset.on = on ? '0' : '1';
+      s.textContent = on ? v - 1 : v + 1;
+      likeBtn.style.color = on ? '' : '#b1323f';
+    });
+    document.getElementById('commentText').value = '';
+    showToast('书评已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享肉包小姨的小说，已生成分享提示');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
